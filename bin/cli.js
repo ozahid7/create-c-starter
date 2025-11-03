@@ -200,6 +200,7 @@ async function main() {
 	console.log(`  cd ${projectName}`)
 	if (!argv.install) console.log("  npm install   # or pnpm install / yarn")
 	console.log("  npm run dev")
+	process.exit(0)
 }
 
 main().catch((err) => {
